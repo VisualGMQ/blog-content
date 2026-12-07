@@ -60,6 +60,6 @@
     也有配套的文章教程：
     {{< article pageRef="/posts/从0开始制作游戏物理引擎（一）" showSummary=false compactSummary=true >}}
 
-	{{< button href="/projects/toy_physics/finish_rigid/sandbox.html" target="_blank" rel="noopener noreferrer" >}}
+	{{< button href="/projects/toy_physics/final_version/sandbox.html" target="_blank" rel="noopener noreferrer" >}}
 	在线示例
 	{{< /button >}}
