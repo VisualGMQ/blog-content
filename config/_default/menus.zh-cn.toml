@@ -15,6 +15,11 @@
   pageRef = "posts"
   weight = 10
 
+[[main]]
+  name = "工程"
+  pageRef = "projects"
+  weight = 15
+
 #[[main]]
 #  name = "Parent"
 #  weight = 20
